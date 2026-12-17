@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Explain a modern job to grandma in one funny sentence (<=25 words)."""
+"""Explain a modern job to grandma in one funny sentence (<=25 words).
+
+The vault analogy does the work: familiar place, invisible twist,
+robbers arriving by email.
+"""
 import os
 from pathlib import Path
 
